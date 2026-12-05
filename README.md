@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <img src="https://i.imgur.com/ТВОЯ_ССЫЛКА_НА_КАРТИНКУ.png" alt="Jenny Mod Legacy Archive" width="800">
+  <img src="https://i.postimg.cc/k5CcJsZ2/a-high-quality-3d-render-in-th-2026-12-05T04-19-07.png" alt="Jenny Mod Legacy Archive" width="800">
 </p>
 
 <p align="center">
